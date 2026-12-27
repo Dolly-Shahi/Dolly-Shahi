@@ -1,6 +1,11 @@
 ![Hi, I’m Dolly. Data Science and AI](./header.svg)
 
-I love meeting people and finding out what makes them tick. That curiosity shows up in my code, too. My latest project started with a question I kept coming back to **— can we spot when a customer might leave?**
+I’m studying **Data Science & AI at Masters’ Union** and looking for a **tech internship**. I’ve built two chatbots, and I also run a candle and gifting business.
+
+I love meeting new people and hearing their stories. Clear communication is one of my strengths, whether I’m talking to a customer about a gift or explaining how a chatbot works.
+
+**Languages** &nbsp; Python · SQL · C · Java  
+**Data tools** &nbsp; Excel · Tableau · pandas · Matplotlib · scikit-learn · Streamlit
 
 ### What I’ve built
 
@@ -12,7 +17,3 @@ I explored 8,807 titles across seven charts. One thing I found was that 2019 was
 
 **[Personal expense tracker](https://github.com/Dolly-Shahi/personal-expense-tracker)**  
 I built a Python tool that shows where my money goes each month and how much of my budget I have left.
-
----
-
-✧ &nbsp; **My toolkit** &nbsp; Python · pandas · Matplotlib · scikit-learn · Streamlit
