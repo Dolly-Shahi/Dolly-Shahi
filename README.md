@@ -9,6 +9,9 @@ I love meeting new people and hearing their stories. Clear communication is one 
 
 ### What I’ve built
 
+**[E-commerce sales dashboard](https://github.com/Dolly-Shahi/Ecommerce-Sales-Intelligence)**  
+I used Python and SQL to analyse 5,111 orders and built a Streamlit dashboard to explore sales, profit and the buying habits of 804 customers.
+
 **[Customer churn predictor](https://github.com/Dolly-Shahi/customer-churn-prediction)**  
 I trained a model on telecom customer data and built a Streamlit app where you can change a customer’s plan and see how the estimated risk changes.
 
